@@ -39,14 +39,14 @@ secchi_plt <- ggplot(data = secchi) +
   )
 secchi_plt  
 
-ggsave(
-  plot = secchi_plt,
-  here('output/secchi/secchi_all_plt.png'),
-  dpi = 300,
-  width = 12.5,
-  height = 9,
-  units = 'in'
-)
+# ggsave(
+#   plot = secchi_plt,
+#   here('output/secchi/secchi_all_plt.png'),
+#   dpi = 300,
+#   width = 12.5,
+#   height = 9,
+#   units = 'in'
+# )
 
 
 # 4. Summary stat df ------------------------------------------------------
@@ -169,6 +169,9 @@ ggsave(
 
 # 6. Summary stats --------------------------------------------------------
 
-# secchi_sum_stat <- secchi %>% 
-#   group_by(station) %>% 
+secchi_sum_stat <- secchi %>%
+  group_by(station) %>%
+  summarise(
+    
+  )
   
